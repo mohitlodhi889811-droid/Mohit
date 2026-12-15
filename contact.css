@@ -1,0 +1,180 @@
+*{
+    margin-left: 35px;
+    margin-right: 35px;
+    
+}
+.sale{
+    margin-top: 60px;
+}
+.scale h1{
+    font-size: 60px;
+    color: #794e4e;
+    }
+.scale p{
+    font-size: 20px;
+    margin-top: -30px;
+    color: #794e4e;
+}
+.support{
+    font-size: 16px;
+    color: #794e4e;
+}
+.digital img{
+    margin-top: 40px;
+    }
+ .flow h2{
+    margin-top: -35px;
+    margin-left: 50px;
+    color: rgb(87, 83, 83);
+ } 
+ .flow p{
+    margin-left: 50px;
+    margin-top: -10px;
+    color: rgb(48, 45, 45);
+ }  
+.market{
+    margin-left: 65px;
+    margin-right: 880px;
+    margin-top: 30px;
+} 
+.input-group{
+    position: relative;
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 400px;
+    }
+.input-group input{
+    width: 100%;
+    padding: 16px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    background: transparent;
+    transition: border-color 0.2s ease;
+}
+.input-group input:focus{
+    border-color: #0052cc;
+}
+.input-group label{
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: white;
+    padding: 0 4px;
+    color: #666;
+    font-size: 16px;
+    pointer-events: none;
+    transition: 0.2s ease all;
+}    
+.input-group input:focus ~ label,
+.input-group input:not(:placeholder-shown) ~ label{
+    top: 0;
+    font-size: 12px;
+    color: #0052cc;
+}
+.first-name{
+    position: relative;
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 400px;
+}
+.first-name input{
+    width: 43%;
+    padding: 16px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+    background: transparent;
+    transition: 0.2s ease;
+}
+.first-name input:focus{
+    color: #0052cc;
+}
+.first-name label{
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: white;
+    padding: 0 4px;
+    color: #666;
+    font-size: 15px;
+    pointer-events: none;
+    transition: 0.2s ease all;
+}
+.first-name input:focus ~ label,
+.first-name input:not(:placeholder-shown) ~ label{
+    top: 0;
+    font-size: 12px;
+    color: #0052cc;
+}
+.poor{
+    margin-left: 240px;
+    width: 370px;
+    margin-top: -72px;
+}
+.side{
+    margin-left: 0px;
+    margin-top: -730px;
+    height: 720px;
+    padding: 10px;
+    }
+.selt{
+    margin-left: 400px;
+    margin-top: -30px;
+    border: none;
+    }
+.login-sec{
+    margin-left: 750px;
+    margin-right: 70px;
+    border-radius: 20px;
+}
+.check p{
+margin-left: 60px;
+margin-top: -20px;
+color: #666;
+}
+.btn-1 button{
+width: 430px;
+padding: 10px;
+font-size: 15px;
+color: white;
+border: none;
+border-radius: 20px;
+background:linear-gradient(#ccc, blue);
+cursor: pointer;
+}
+.private a{
+text-decoration: none;
+color: #2a2525;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.private{
+font-size: 14px;
+margin-top: 20px;
+}
+.copies{
+font-size: 14px;
+text-align: center;
+margin-top:20px;
+}
+.copies a{
+color: #2c2c33;
+text-decoration: none;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.private a:hover{
+color: #3f5efb;
+transition: 0.3s ease;
+}
+.copies a:hover{
+color: #3f5efb;
+transition: 0.3s ease;
+}
+  
+
+
+    

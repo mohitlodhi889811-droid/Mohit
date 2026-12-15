@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.contentful{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 45px;
+    gap: 180px;
+}
+.contentful p{
+    color: rgb(148, 136, 136);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.contentful a{
+    color: rgb(167, 167, 235);
+    
+}
+.contentful a:hover{
+    text-decoration: dotted;
+    transition: 0.3s ease;
+    color: rgb(142, 44, 233);
+}
+.welcome{
+    text-align: center;
+    margin-top: 120px;
+}
+.welcome h1{
+    font-size: 50px;
+    font-weight: 200;
+    color: rgb(61, 60, 60);
+}
+.welcome h2{
+    font-size: 30px;
+    margin-top: 20px;
+    color: rgb(158, 151, 151);
+    font-weight: 200;
+}
+.EMAIL{
+    margin-left: 80px;
+    margin-top: 20px;
+    }
+.EMAIL input{
+    padding: 8px;
+    width: 335px;
+}    
+.password{
+    margin-left: 80px;
+    }
+.password input{
+    padding: 8px;
+    width: 335px;
+}
+.checkbox{
+    margin-left:80px;
+} 
+.checkbox input{
+    width: 20px;
+    }
+.btn-form button{
+    width: 350px;
+    margin-left: 80px;
+    border: none;
+    font-size: 17px;
+    padding: 8px;
+    background:linear-gradient(rgb(255, 255, 255), #3f5df7 );
+    cursor: pointer;
+&:hover{
+        background-color: #d6deff;
+        transition: 0.3s ease;
+        transform: scale(1.05);
+        }
+    } 
+.btn-form2 button{
+    width: 350px;
+    margin-left: 80px;
+    font-size: 17px;
+    padding: 8px;
+    background-color: aliceblue;
+    border: 1px solid #dbe1fd;
+    cursor: pointer;
+    border-radius: 8px;
+    &:hover{
+        background-color: #3f5df7;
+        transform: scale(1.05);
+        transition: 0.3s ease;
+    }
+}
+.google{
+    margin-left: 130px;
+    margin-top: 40px;
+    text-align: center;
+width: 140px;
+} 
+.google button{
+    display: flex;
+    align-items: center;
+    color: black;
+    text-decoration: none;
+    text-align: center;
+    width: 120px;
+    padding: 10px;
+    font-size: 20px;
+    background-color: aliceblue;
+    border: 1px solid #dbe1fd;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.google img{
+    margin-right: 5px;
+    }     
+.git{
+    margin-left: 280px;
+    margin-top: -41px;
+    }
+.git button{
+    display: flex;
+    align-items: center;
+    color: black; 
+    text-decoration: none;
+    text-align: center;
+    width: 120px;
+    padding: 10px;
+    font-size: 20px;
+    background-color: aliceblue;
+    border: 1px solid #dbe1fd;
+    border-radius: 20px;
+    cursor: pointer;
+    }
+.loggin{
+    border: 1px solid #d6deff;
+    border-radius: 20px;
+    height: 450px;
+    box-shadow:#3f5df7;
+    margin-left: 520px;
+    margin-right: 510px;
+}
+.Reset{
+    display: flex;
+    justify-content: center;
+    color: #3f5df7;
+    margin-top: 20px;
+}
+.Reset a{
+    color: #4f6af5;
+    font-size: 14px;
+    font-weight: 300;
+    text-decoration: none;
+}
+
+     
+
+
